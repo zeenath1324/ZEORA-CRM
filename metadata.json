@@ -1,0 +1,6 @@
+{
+  "name": "ZEORA CRM",
+  "description": "Enterprise Customer Relationship Management SaaS platform for managing leads, contacts, companies, deals, sales pipeline, tasks, calendar, communications, campaigns, support, analytics, team, and automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
